@@ -1,3 +1,5 @@
+[![Play Online](https://shields.io🎪_Play_Online-Launch_Game-2ea44f?style=for-the-badge)][(https://sapulpater.github.io/La-noce-au-village/)
+
 # 🎪 La Noce au Village - Digital Carnival Game
 
 🇫🇷 *Vous parlez français ? [Cliquez ici pour lire la présentation en français en bas de page](#-version-française).*
